@@ -8,11 +8,30 @@ class InitialSeeder extends Seeder
 {
     public function run()
     {
+        // Seed Admin User
+        $this->seedAdminUser();
+
         // Seed Settings
         $this->seedSettings();
 
         // Seed Sample Pages
         $this->seedPages();
+    }
+
+    protected function seedAdminUser()
+    {
+        $user = [
+            'name' => 'Administrator',
+            'username' => 'admin',
+            'email' => 'admin@example.com',
+            'password' => password_hash('admin123', PASSWORD_DEFAULT),
+            'role' => 'super_admin',
+            'status' => 'active',
+            'created_at' => date('Y-m-d H:i:s'),
+            'updated_at' => date('Y-m-d H:i:s'),
+        ];
+
+        $this->db->table('users')->insert($user);
     }
 
     protected function seedSettings()
@@ -42,6 +61,26 @@ class InitialSeeder extends Seeder
                 'setting_key' => 'address',
                 'value_en' => '123 Business Street, City, Country',
                 'value_ar' => 'شارع الأعمال 123، المدينة، البلد',
+            ],
+            [
+                'setting_key' => 'social_facebook',
+                'value_en' => 'https://facebook.com/example',
+                'value_ar' => 'https://facebook.com/example',
+            ],
+            [
+                'setting_key' => 'social_twitter',
+                'value_en' => 'https://twitter.com/example',
+                'value_ar' => 'https://twitter.com/example',
+            ],
+            [
+                'setting_key' => 'social_instagram',
+                'value_en' => 'https://instagram.com/example',
+                'value_ar' => 'https://instagram.com/example',
+            ],
+            [
+                'setting_key' => 'social_linkedin',
+                'value_en' => 'https://linkedin.com/company/example',
+                'value_ar' => 'https://linkedin.com/company/example',
             ],
         ];
 

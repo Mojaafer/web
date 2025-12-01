@@ -30,6 +30,9 @@
     <!-- Bootstrap Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
 
+    <!-- AOS Animation Library -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,11 +44,17 @@
 
     <!-- Custom CSS -->
     <link href="<?= base_url('css/style.css') ?>" rel="stylesheet">
+    <link href="<?= base_url('css/animations.css') ?>" rel="stylesheet">
     <?php if ($isRtl): ?>
         <link href="<?= base_url('css/rtl.css') ?>" rel="stylesheet">
     <?php endif; ?>
 </head>
 <body class="<?= $isRtl ? 'rtl' : 'ltr' ?>">
+    <!-- Page Loader -->
+    <div id="page-loader" class="page-loader">
+        <div class="loader-spinner"></div>
+    </div>
+
     <!-- Header -->
     <?= view('partials/header') ?>
 
@@ -57,10 +66,29 @@
     <!-- Footer -->
     <?= view('partials/footer') ?>
 
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
     <!-- Bootstrap 5 JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
+    <!-- AOS Animation Library -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
     <!-- Custom JS -->
     <script src="<?= base_url('js/main.js') ?>"></script>
+
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 50,
+            mirror: false
+        });
+    </script>
 </body>
 </html>

@@ -21,6 +21,7 @@ class Filters extends BaseConfig
         'invalidchars'  => InvalidChars::class,
         'secureheaders' => SecureHeaders::class,
         'language'      => \App\Filters\LanguageFilter::class,
+        'adminAuth'     => \App\Filters\AdminAuthFilter::class,
     ];
 
     /**
