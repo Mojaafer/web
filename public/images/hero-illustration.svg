@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Circle -->
+  <circle cx="250" cy="200" r="180" fill="url(#grad1)" opacity="0.5"/>
+
+  <!-- Computer/Device -->
+  <rect x="120" y="100" width="260" height="160" rx="10" fill="#ffffff" opacity="0.9"/>
+  <rect x="130" y="110" width="240" height="130" rx="5" fill="#1e293b"/>
+
+  <!-- Screen Content -->
+  <rect x="145" y="125" width="80" height="8" rx="4" fill="#3b82f6"/>
+  <rect x="145" y="140" width="120" height="6" rx="3" fill="#64748b"/>
+  <rect x="145" y="152" width="100" height="6" rx="3" fill="#64748b"/>
+  <rect x="145" y="164" width="140" height="6" rx="3" fill="#64748b"/>
+
+  <!-- Code Lines -->
+  <rect x="145" y="185" width="60" height="4" rx="2" fill="#22c55e"/>
+  <rect x="215" y="185" width="40" height="4" rx="2" fill="#f59e0b"/>
+  <rect x="145" y="195" width="80" height="4" rx="2" fill="#3b82f6"/>
+  <rect x="235" y="195" width="30" height="4" rx="2" fill="#ef4444"/>
+  <rect x="145" y="205" width="50" height="4" rx="2" fill="#8b5cf6"/>
+  <rect x="205" y="205" width="70" height="4" rx="2" fill="#64748b"/>
+  <rect x="145" y="215" width="90" height="4" rx="2" fill="#22c55e"/>
+
+  <!-- Device Stand -->
+  <rect x="200" y="260" width="100" height="10" rx="2" fill="#e2e8f0"/>
+  <rect x="180" y="270" width="140" height="8" rx="4" fill="#cbd5e1"/>
+
+  <!-- Floating Elements -->
+  <circle cx="350" cy="80" r="25" fill="#ffffff" opacity="0.8"/>
+  <rect x="340" y="72" width="20" height="16" rx="2" fill="#3b82f6"/>
+
+  <circle cx="100" cy="150" r="20" fill="#ffffff" opacity="0.8"/>
+  <polygon points="95,145 95,155 107,150" fill="#22c55e"/>
+
+  <circle cx="400" cy="250" r="22" fill="#ffffff" opacity="0.8"/>
+  <rect x="390" y="242" width="20" height="16" rx="8" fill="#f59e0b"/>
+
+  <!-- Connection Lines -->
+  <line x1="120" y1="100" x2="100" y2="150" stroke="#ffffff" stroke-width="2" opacity="0.3" stroke-dasharray="5,5"/>
+  <line x1="380" y1="130" x2="350" y2="80" stroke="#ffffff" stroke-width="2" opacity="0.3" stroke-dasharray="5,5"/>
+  <line x1="380" y1="220" x2="400" y2="250" stroke="#ffffff" stroke-width="2" opacity="0.3" stroke-dasharray="5,5"/>
+
+  <!-- Decorative Dots -->
+  <circle cx="80" cy="280" r="5" fill="#ffffff" opacity="0.5"/>
+  <circle cx="420" cy="120" r="4" fill="#ffffff" opacity="0.5"/>
+  <circle cx="440" cy="180" r="3" fill="#ffffff" opacity="0.5"/>
+  <circle cx="60" cy="200" r="4" fill="#ffffff" opacity="0.5"/>
+</svg>

@@ -1,0 +1,43 @@
+# CodeIgniter 4 .gitignore
+
+# Composer
+/vendor/
+composer.lock
+
+# Environment
+.env
+
+# Writable directory
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/uploads/*
+!/writable/cache/.gitkeep
+!/writable/logs/.gitkeep
+!/writable/session/.gitkeep
+!/writable/uploads/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+/phpunit.xml
+/phpunit.result.cache
+/.phpunit.result.cache
+
+# Build
+/node_modules/
+/public/build/
+
+# Misc
+*.log
+*.bak
+*.tmp
