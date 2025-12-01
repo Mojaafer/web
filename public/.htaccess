@@ -1,0 +1,31 @@
+# Disable directory browsing
+Options -Indexes
+
+# Turn on URL rewriting
+RewriteEngine On
+
+# If the requested path is not a file
+RewriteCond %{REQUEST_FILENAME} !-f
+# If the requested path is not a directory
+RewriteCond %{REQUEST_FILENAME} !-d
+# Rewrite all requests to index.php
+RewriteRule ^(.*)$ index.php/$1 [L]
+
+# If running in a subfolder, add this line:
+# RewriteBase /subfolder/
+
+# Security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# Prevent access to dot files
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Set default charset
+AddDefaultCharset UTF-8

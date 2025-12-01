@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0f9ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0f2fe;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="400" fill="url(#bgGrad)" rx="20"/>
+
+  <!-- Office Scene -->
+  <!-- Desk -->
+  <rect x="50" y="280" width="400" height="15" rx="5" fill="#1e293b"/>
+  <rect x="70" y="295" width="20" height="80" fill="#334155"/>
+  <rect x="410" y="295" width="20" height="80" fill="#334155"/>
+
+  <!-- Monitor -->
+  <rect x="150" y="150" width="200" height="120" rx="8" fill="#1e293b"/>
+  <rect x="160" y="160" width="180" height="95" rx="4" fill="#0ea5e9"/>
+  <rect x="230" y="270" width="40" height="15" fill="#475569"/>
+  <rect x="200" y="280" width="100" height="5" rx="2" fill="#64748b"/>
+
+  <!-- Screen Content -->
+  <rect x="175" y="175" width="60" height="6" rx="3" fill="#ffffff"/>
+  <rect x="175" y="188" width="100" height="4" rx="2" fill="#bae6fd"/>
+  <rect x="175" y="198" width="80" height="4" rx="2" fill="#bae6fd"/>
+  <rect x="175" y="215" width="40" height="20" rx="4" fill="#22c55e"/>
+
+  <!-- Person -->
+  <!-- Head -->
+  <circle cx="100" cy="180" r="35" fill="#fcd34d"/>
+  <circle cx="90" cy="175" r="4" fill="#1e293b"/>
+  <circle cx="110" cy="175" r="4" fill="#1e293b"/>
+  <path d="M88 190 Q100 200 112 190" stroke="#1e293b" stroke-width="2" fill="none"/>
+
+  <!-- Body -->
+  <rect x="70" y="215" width="60" height="70" rx="10" fill="#3b82f6"/>
+  <rect x="65" y="225" width="20" height="50" rx="5" fill="#3b82f6"/>
+  <rect x="115" y="225" width="20" height="50" rx="5" fill="#3b82f6"/>
+
+  <!-- Plant -->
+  <rect x="380" y="230" width="30" height="50" rx="5" fill="#854d0e"/>
+  <ellipse cx="395" cy="200" rx="30" ry="40" fill="#22c55e"/>
+  <ellipse cx="385" cy="190" rx="20" ry="30" fill="#16a34a"/>
+
+  <!-- Coffee Cup -->
+  <rect x="320" y="255" width="25" height="30" rx="3" fill="#ffffff"/>
+  <path d="M345 260 Q360 270 345 280" stroke="#94a3b8" stroke-width="3" fill="none"/>
+  <path d="M325 250 Q330 240 335 250" stroke="#94a3b8" stroke-width="2" fill="none" opacity="0.5"/>
+
+  <!-- Books Stack -->
+  <rect x="60" y="255" width="50" height="8" rx="2" fill="#ef4444"/>
+  <rect x="55" y="263" width="55" height="8" rx="2" fill="#3b82f6"/>
+  <rect x="58" y="271" width="52" height="8" rx="2" fill="#22c55e"/>
+
+  <!-- Floating Icons -->
+  <circle cx="420" cy="100" r="25" fill="#ffffff" opacity="0.9" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.1))"/>
+  <text x="420" y="108" text-anchor="middle" font-size="20">💡</text>
+
+  <circle cx="80" cy="80" r="20" fill="#ffffff" opacity="0.9" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.1))"/>
+  <text x="80" y="87" text-anchor="middle" font-size="16">⚡</text>
+
+  <circle cx="450" cy="200" r="18" fill="#ffffff" opacity="0.9" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.1))"/>
+  <text x="450" y="206" text-anchor="middle" font-size="14">🎯</text>
+</svg>
